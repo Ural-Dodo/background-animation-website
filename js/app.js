@@ -19,3 +19,9 @@ swiperText.on('slideChange', function() {
         ease: Power2.easeOut
     })
 })
+
+swiperText.on('slideChangeTransitionStart', function (){
+    video.classList.add('change');
+}).on('slideChangeTransitionEnd', function() {
+    video.classList.remove('change');
+})
