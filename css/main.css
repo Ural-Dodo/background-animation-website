@@ -5,11 +5,31 @@
 }
 
 :root {
-
+    --swiper-theme-color: #646464;
+    --swiper-navigation-size: 30px;
+    --swiper-navigation-sides-offset: 40px;
+    --swiper-pagination-bottom: 20px;
+    --swiper-pagination-color: rgb(193, 192, 192);
+    --swiper-pagination-bullet-inactive-color: rgb(56, 56, 56);
+    --swiper-pagination-bullet-inactive-opacity: 1;
 }
 
 body {
     background-color: black;
     color: white;
-    
 }
+
+.slider {
+    height: 100vh;
+}
+
+.slider .slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide__content {
+    text-align: center;
+}
+
