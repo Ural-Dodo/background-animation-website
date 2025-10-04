@@ -6,7 +6,7 @@ const swiperText = new Swiper('.swiper', {
         clickable: true,
     },
     navigation: {
-        prevEl: '.swiper-button-prex',
+        prevEl: '.swiper-button-prev',
         nextEl: '.swiper-button-next',
     }
 })
